@@ -9,6 +9,18 @@ import { REDUCED_MOTION, useMediaQuery } from "../hooks/useMediaQuery";
 
 const experienceItems = [
   {
+    role: "AI/ML Engineer",
+    company: "Sri Lanka Telecom",
+    location: "Colombo HQ",
+    period: "Nov 2026 - Present · Internship",
+    description: "Contributing to the design, development, and deployment of data-driven artificial intelligence and machine learning solutions at Sri Lanka Telecom (SLT-MOBITEL). Focused on transforming complex telecom and enterprise datasets into predictive models, automated workflows, and scalable intelligent systems.",
+highlights: [
+  "Engineered and fine-tuned machine learning models for predictive analytics and automated decision-making using real-world enterprise datasets.",
+  "Built end-to-end data preprocessing, feature engineering, and model evaluation pipelines using Python, Scikit-learn, and deep learning frameworks.",
+  "Collaborated with cross-functional engineering teams to integrate AI/ML models into scalable backend services and APIs.",
+  "Performed exploratory data analysis (EDA) and hyperparameter tuning to optimize model accuracy and inference performance."
+]
+  {
     role: "Intern Software Engineer",
     company: "GTS Active",
     location: "Kadawatha, Colombo",
@@ -90,19 +102,21 @@ function Experience() {
                       {item.description}
                     </p>
 
-                    <ul className="mt-8 space-y-3">
-                      {item.highlights.map((highlight) => (
-                        <li
-                          key={highlight}
-                          className="flex items-center gap-4 rounded-2xl border border-white/[0.07] bg-white/[0.025] px-5 py-4 text-[0.95rem] leading-6 text-fg-2"
-                        >
-                          <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-violet-500/15 text-violet-300">
-                            <Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" />
-                          </span>
-                          {highlight}
-                        </li>
-                      ))}
-                    </ul>
+                    {item.highlights.length > 0 && (
+                      <ul className="mt-8 space-y-3">
+                        {item.highlights.map((highlight) => (
+                          <li
+                            key={highlight}
+                            className="flex items-center gap-4 rounded-2xl border border-white/[0.07] bg-white/[0.025] px-5 py-4 text-[0.95rem] leading-6 text-fg-2"
+                          >
+                            <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-violet-500/15 text-violet-300">
+                              <Check className="h-3 w-3" strokeWidth={3} aria-hidden="true" />
+                            </span>
+                            {highlight}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
                   </TiltCard>
                 </Reveal>
               </li>
