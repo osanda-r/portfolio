@@ -20,6 +20,7 @@ highlights: [
   "Collaborated with cross-functional engineering teams to integrate AI/ML models into scalable backend services and APIs.",
   "Performed exploratory data analysis (EDA) and hyperparameter tuning to optimize model accuracy and inference performance."
 ]
+  },
   {
     role: "Intern Software Engineer",
     company: "GTS Active",
