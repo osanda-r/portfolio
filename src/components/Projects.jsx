@@ -7,10 +7,10 @@ import pro4 from "../images/pro4.png";
 import pro7 from "../images/pro7.png";
 import pro8 from "../images/pro8.png";
 import pro9 from "../images/pro9.jpeg";
-
 // import pro10 from "../images/pro10.png";
 import pro11 from "../images/pro11.png";
 import pro12 from "../images/pro12.png";
+import pro13 from "../images/pro13.png";
 import githubCover from "../images/github_pro.png";
 import Reveal from "./Reveal";
 import SectionHeader from "./SectionHeader";
@@ -23,9 +23,17 @@ const projects = [
   {
     title: "EcoTrack - Smart Waste Collection & Reporting System",
     description:
-      "web-based waste management system connecting citizens, municipal administrators, and collection workers. Implemented garbage reporting with photos and map locations, complaint tracking, collection scheduling, task assignment, notifications, and analytics.",
+      "Web-based waste management system connecting citizens, municipal administrators, and collection workers. Implemented garbage reporting with photos and map locations, complaint tracking, collection scheduling, task assignment, notifications, and analytics.",
     image: pro11,
     url: "https://ecotrackpluse.netlify.app/",
+    tag: "Full Stack",
+  },
+  {
+    title: "OmniDesk-POS ",
+    description:
+      "OmniDesk-POS is a feature-rich, offline-first Point of Sale (POS) system designed to manage retail sales, inventory, purchasing, reporting, staff permissions, and business operations through a single terminal.Unlike traditional POS systems, OmniDesk-POS focuses on security, financial accuracy, auditability, and hardware-level integration, making it suitable for businesses that need reliable operations without depending on cloud connectivity.",
+    image: pro13,
+    url: "https://github.com/osanda-r/OmniDesk-POS",
     tag: "Full Stack",
   },
   {
