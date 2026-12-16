@@ -1,4 +1,5 @@
 // src/components/Projects.jsx
+import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import pro1 from "../images/pro1.png";
 import pro2 from "../images/pro2.png";
@@ -247,8 +248,10 @@ function ProjectCard({ project, featured, index }) {
 }
 
 function Projects() {
+  const [showAllProjects, setShowAllProjects] = useState(false);
   const [statsRef, statsVisible] = useInView({ threshold: 0.4 });
   const reducedMotion = useMediaQuery(REDUCED_MOTION);
+  const visibleProjects = showAllProjects ? projects : projects.slice(0, 8);
 
   return (
     <section id="projects" className="relative px-5 py-24 md:px-8 md:py-28">
@@ -277,12 +280,24 @@ function Projects() {
         </div>
 
         <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {projects.map((project, index) => (
+          {visibleProjects.map((project, index) => (
             <Reveal key={project.title} delay={(index % 3) * 90} className={index === 0 ? "xl:col-span-2" : ""}>
               <ProjectCard project={project} featured={index === 0} index={index} />
             </Reveal>
           ))}
         </div>
+        {projects.length > 8 && (
+          <div className="mt-10 flex justify-center">
+            <button
+              type="button"
+              className="link-cta"
+              onClick={() => setShowAllProjects((showAll) => !showAll)}
+            >
+              {showAllProjects ? "Show fewer projects" : "View more projects"}
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );
